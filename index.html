@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pluszowe Dinozaury | Wrocław</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+<style>
+:root{
+    --accent:#00ff88;
+    --glass:rgba(255,255,255,0.08);
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Inter', sans-serif;
+}
+
+body{
+    background:#0e0e0e;
+    color:white;
+    overflow-x:hidden;
+}
+
+/* PREMIUM HERO */
+.hero{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:40px;
+    background:
+        linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.8)),
+        url("dino-bg.jpg");
+    background-size:cover;
+    background-position:center;
+}
+
+.hero h1{
+    font-size:52px;
+    font-weight:800;
+    margin-bottom:20px;
+    letter-spacing:-1px;
+}
+
+.hero p{
+    max-width:700px;
+    opacity:0.85;
+    font-size:18px;
+    margin-bottom:40px;
+}
+
+/* TECHNO BUTTON */
+.cta{
+    padding:16px 40px;
+    border-radius:50px;
+    text-decoration:none;
+    color:black;
+    background:var(--accent);
+    font-weight:600;
+    transition:0.3s;
+    margin:10px;
+}
+
+.cta:hover{
+    transform:scale(1.05);
+}
+
+/* ANIMOWANY DINO BUTTON */
+.dino-button{
+    position:fixed;
+    bottom:30px;
+    right:30px;
+    width:70px;
+    height:70px;
+    background:url("dino-bg.jpg");
+    background-size:cover;
+    border-radius:50%;
+    box-shadow:0 10px 25px rgba(0,0,0,0.5);
+    animation:float 3s ease-in-out infinite;
+    cursor:pointer;
+    border:3px solid var(--accent);
+}
+
+@keyframes float{
+    0%{ transform:translateY(0px); }
+    50%{ transform:translateY(-12px); }
+    100%{ transform:translateY(0px); }
+}
+
+/* GLASS SECTION */
+.section{
+    padding:100px 20px;
+    text-align:center;
+    background:#111;
+}
+
+.glass{
+    background:var(--glass);
+    backdrop-filter:blur(20px);
+    padding:40px;
+    border-radius:20px;
+    max-width:900px;
+    margin:0 auto;
+}
+
+/* OPINIE */
+.reviews{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+    margin-top:40px;
+}
+
+.review{
+    background:var(--glass);
+    padding:30px;
+    border-radius:15px;
+    text-align:left;
+}
+
+footer{
+    padding:40px;
+    text-align:center;
+    background:#000;
+    opacity:0.6;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+    .hero h1{ font-size:34px; }
+}
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+    <h1>Pluszowe Dinozaury Wrocław 🦖</h1>
+    <p>Nie jesteśmy zabawką. Jesteśmy doświadczeniem. Odwiedź nasz sklep stacjonarny we Wrocławiu i zobacz, dlaczego klienci wracają.</p>
+
+    <a href="https://www.pinterest.com/pin/68747097844/" target="_blank" class="cta">
+        Pinterest
+    </a>
+
+    <a href="#" class="cta">
+        Zostaw opinię w Google
+    </a>
+</section>
+
+<section class="section">
+    <div class="glass">
+        <h2>Odwiedź nas we Wrocławiu</h2>
+        <p>Sklep stacjonarny – centrum Wrocławia. Przyjdź, przytul, wybierz swojego dinozaura.</p>
+    </div>
+</section>
+
+<section class="section">
+    <h2>Opinie klientów</h2>
+    <div class="reviews">
+        <div class="review">
+            <p>„Najlepszy pluszak, jaki kupiłam dziecku. Jakość premium.”</p>
+            <strong>— Anna, Wrocław</strong>
+        </div>
+        <div class="review">
+            <p>„Wygląda jak marka technologiczna, a sprzedają dinozaury. Kocham to.”</p>
+            <strong>— Michał</strong>
+        </div>
+        <div class="review">
+            <p>„Obsługa top. Sklep w centrum, łatwo trafić.”</p>
+            <strong>— Katarzyna</strong>
+        </div>
+    </div>
+</section>
+
+<a href="https://www.pinterest.com/pin/68747097844/" target="_blank" class="dino-button"></a>
+
+<footer>
+© 2026 Pluszowe Dinozaury | Wrocław
+</footer>
+
+</body>
+</html>
